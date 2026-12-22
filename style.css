@@ -749,15 +749,15 @@ footer img {
 /* itch.io published game */
 .project-grid-main .project-buttons .itch-btn {
     position: relative;
-    background: linear-gradient(135deg, #e04a5c, #fa5c5c);
-    border-color: rgba(250, 92, 92, .7);
+    background: linear-gradient(135deg, #168b48, #21b85a);
+    border-color: rgba(52, 211, 112, .7);
     color: #fff;
-    box-shadow: 0 0 0 1px rgba(250, 92, 92, .12), 0 7px 22px rgba(250, 92, 92, .22);
+    box-shadow: 0 0 0 1px rgba(52, 211, 112, .12), 0 7px 22px rgba(33, 184, 90, .22);
 }
 
 .project-grid-main .project-buttons .itch-btn:hover {
-    background: linear-gradient(135deg, #fa5c5c, #ff7a7a);
-    border-color: #ff8f8f;
-    box-shadow: 0 10px 28px rgba(250, 92, 92, .34);
+    background: linear-gradient(135deg, #20a957, #2bd66b);
+    border-color: #55e58a;
+    box-shadow: 0 10px 28px rgba(33, 184, 90, .34);
     transform: translateY(-2px);
 }
